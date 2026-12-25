@@ -1,6 +1,4 @@
-# Vernier
-
-**Fine-Grained Position-Guided Range Indexing for Disaggregated Memory**
+# Vernier: From Key Space to Position Space for Fast Range Scans in Disaggregated Memory
 
 Vernier stores sorted records in a Base and appends updates to a Delta.
 A key's position counts the Base keys smaller than it. The same position
